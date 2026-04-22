@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>BATNA – Accountability as Care</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #ffffff;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        padding: 20px;
+        color: #161617;
+    }
+    .container {
+        width: 680px;
+        height: 600px;
+        background-color: #f2f2f2;
+        border: 1px solid #08093E;
+        padding: 20px;
+        box-sizing: border-box;
+        overflow-y: auto;
+    }
+    h1 {
+        font-size: 22px;
+        color: #12195B;
+        margin-bottom: 8px;
+    }
+    .socratic-question {
+        font-size: 15px;
+        margin-bottom: 20px;
+        color: #161617;
+    }
+    .accordion-item {
+        margin-bottom: 10px;
+        border: 1px solid #0A0c4F;
+        background-color: #ffffff;
+    }
+    .accordion-header {
+        background-color: #08093E;
+        color: #FFFFFF;
+        padding: 12px;
+        cursor: pointer;
+        font-weight: bold;
+    }
+    .accordion-content {
+        display: none;
+        padding: 12px;
+        color: #161617;
+        border-top: 1px solid #0A0c4F;
+    }
+</style>
+<script>
+    function toggleAccordion(id) {
+        var content = document.getElementById(id);
+        if (content.style.display === "block") {
+            content.style.display = "none";
+        } else {
+            content.style.display = "block";
+        }
+    }
+</script>
+</head>
+<body>
+<div class="container">
+<h1>BATNA: Negotiating with Accountability as Care</h1>
+<p class="socratic-question"><strong>When walking away is not a realistic option, how can leaders hold the line on what is reasonable while still meeting their responsibility to the school community?</strong></p>
+
+<div class="accordion-item">
+    <div class="accordion-header" onclick="toggleAccordion('a1')">Power of partial alternatives</div>
+    <div class="accordion-content" id="a1">
+        Identify options that may not fully replace the deal on the table but can open up new possibilities.
+    </div>
+</div>
+
+<div class="accordion-item">
+    <div class="accordion-header" onclick="toggleAccordion('a2')">Avoid fear</div>
+    <div class="accordion-content" id="a2">
+        Even if your alternatives look bleak, it may still be rational for the other side to make concessions. Dependence in negotiations is rarely one-sided, and feeling vulnerable does not mean you lack leverage.
+    </div>
+</div>
+
+<div class="accordion-item">
+    <div class="accordion-header" onclick="toggleAccordion('a3')">Temporary alternatives</div>
+    <div class="accordion-content" id="a3">
+        Understanding when you can rely on tacit acceptance rather than waiting for a clear “yes” gives you more room to manoeuvre.
+    </div>
+</div>
+
+<div class="accordion-item">
+    <div class="accordion-header" onclick="toggleAccordion('a4')">Consider players and the process</div>
+    <div class="accordion-content" id="a4">
+        Distinguish between the organisation you are negotiating with and the individual people you are dealing with.
+    </div>
+</div>
+
+<div class="accordion-item">
+    <div class="accordion-header" onclick="toggleAccordion('a5')">Reframe threats as warnings</div>
+    <div class="accordion-content" id="a5">
+        Exchange analysis of potential lost revenue and reputational damage, with some attendant posturing.
+    </div>
+</div>
+
+<div class="accordion-item">
+    <div class="accordion-header" onclick="toggleAccordion('a6')">Fairness</div>
+    <div class="accordion-content" id="a6">
+        The real challenge is not caring less. It is finding ways to make the other side care more. Consider what is reasonable.
+    </div>
+</div>
+
+</div>
+</body>
+</html>
